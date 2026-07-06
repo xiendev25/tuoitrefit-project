@@ -1,0 +1,28 @@
+DANH SÁCH KHÔNG NHẬP ĐƯỢC
+
+Dòng 10 (MSSV 2125350099): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 22 (MSSV 2124220010): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 23: Không tìm thấy sinh viên có MSSV 2142110175
+Dòng 25 (MSSV 2124220005): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 26 (MSSV 2124220034): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 27 (MSSV 2124220028): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 29 (MSSV 2124220003): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 30 (MSSV 2124220018): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 32 (MSSV 2124220006): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 33 (MSSV 2124220025): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 36 (MSSV 2124220037): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 38 (MSSV 2124220016): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 48: Không tìm thấy sinh viên có MSSV 212522014
+Dòng 50 (MSSV 2124110130): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 51 (MSSV 2125220001): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 52 (MSSV 2125220006): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 55 (MSSV 2125350026): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 57 (MSSV 2124110108): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 58 (MSSV 2124110113): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 59 (MSSV 2125350017): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 60 (MSSV 2124110272): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 61 (MSSV 2124110260): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 63 (MSSV 2123110166): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 65 (MSSV 2125350017): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 66 (MSSV 2125110005): Đã điểm danh hoạt động 'Tham gia cổ vũ Chung kết Hội diễn văn nghệ - Be A Star' trước đó.
+Dòng 72: Không tìm thấy sinh viên có MSSV 2125330127

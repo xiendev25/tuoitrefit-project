@@ -1,0 +1,11 @@
+DANH SÁCH KHÔNG NHẬP ĐƯỢC
+
+Dòng 4: Không tìm thấy sinh viên có MSSV 2125300045
+Dòng 5: Không tìm thấy sinh viên có MSSV 2124300021
+Dòng 6: Không tìm thấy sinh viên có MSSV 2125300201
+Dòng 13: Không tìm thấy sinh viên có MSSV 2124300072
+Dòng 22 (MSSV 2123110364): Đã điểm danh hoạt động 'Sinh viên tham gia Hội thao 2026' trước đó.
+Dòng 25 (MSSV 2123110342): Đã điểm danh hoạt động 'Sinh viên tham gia Hội thao 2026' trước đó.
+Dòng 47 (MSSV 2125350025): Đã điểm danh hoạt động 'Sinh viên tham gia Hội thao 2026' trước đó.
+Dòng 50 (MSSV 2124110027): Đã điểm danh hoạt động 'Sinh viên tham gia Hội thao 2026' trước đó.
+Dòng 61 (MSSV 2124110042): Đã điểm danh hoạt động 'Sinh viên tham gia Hội thao 2026' trước đó.

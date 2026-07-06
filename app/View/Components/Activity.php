@@ -1,0 +1,51 @@
+<?php
+
+namespace App\View\Components;
+
+use App\Models\Activities;
+use App\Models\Config;
+use Closure;
+use Illuminate\Contracts\View\View;
+use Illuminate\View\Component;
+
+class Activity extends Component
+{
+    /**
+     * Create a new component instance.
+     */
+    public function __construct()
+    {
+        //
+    }
+
+    /**
+     * Get the view / contents that represent the component.
+     */
+    public function render(): View|Closure|string
+    {
+        
+$config = Config::first();
+            $school_year = $config->school_year;
+            $semester = $config->semester;
+
+        $liveActivities = Activities::query()
+            ->select('id', 'activity_name', 'description', 'point', 'status', 'created_at')
+            ->where('type', 'add')
+            ->where('semester', $semester)
+            ->where('school_year', $school_year)
+            ->where('status', 1)
+            ->orderByDesc('created_at')
+            ->limit(4)
+            ->get();
+        $otherActivities = Activities::query()
+            ->select('id', 'activity_name', 'description', 'point', 'status', 'created_at')
+            ->where('type', 'add')
+            ->where('semester', $semester)
+            ->where('school_year', $school_year)
+            ->where('status', 0)
+            ->orderByDesc('created_at')
+            ->limit(8)
+            ->get();
+        return view('components.activity', compact('liveActivities', 'otherActivities'));
+    }
+}

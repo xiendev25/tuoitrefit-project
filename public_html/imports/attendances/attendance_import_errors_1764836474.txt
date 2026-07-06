@@ -1,0 +1,5 @@
+DANH SÁCH KHÔNG NHẬP ĐƯỢC
+
+Dòng 17: Không tìm thấy sinh viên có MSSV 2125190005
+Dòng 18: Không tìm thấy sinh viên có MSSV 2125100021
+Dòng 40 (MSSV 2125110095): Đã điểm danh hoạt động 'Bình chọn cho nhóm sinh viên Trường Cao đẳng Công Thương TP.HCM - Giải thưởng EURÉKA 2025' trước đó.

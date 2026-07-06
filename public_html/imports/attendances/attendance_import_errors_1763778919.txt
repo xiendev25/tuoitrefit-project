@@ -1,0 +1,72 @@
+DANH SÁCH KHÔNG NHẬP ĐƯỢC
+
+Dòng 2 (MSSV 2123110308): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 3 (MSSV 2124110319): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 4 (MSSV 2124110074): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 5 (MSSV 2124220018): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 6 (MSSV 2125110197): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 7 (MSSV 2124110097): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 8 (MSSV 2124110075): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 9 (MSSV 2125110176): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 10 (MSSV 2125110158): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 11 (MSSV 2123220034): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 12 (MSSV 2125350052): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 13 (MSSV 2125110201): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 14 (MSSV 2124220003): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 15 (MSSV 2124110330): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 16 (MSSV 2125110227): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 17 (MSSV 2123110142): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 18 (MSSV 2123110126): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 19 (MSSV 2125110263): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 20 (MSSV 2125110095): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 21 (MSSV 2123220084): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 22 (MSSV 2125350075): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 23 (MSSV 2124110291): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 24 (MSSV 2124110130): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 25 (MSSV 2124110249): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 26 (MSSV 2124110120): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 27 (MSSV 2124110202): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 28 (MSSV 2124110204): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 29 (MSSV 2125110097): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 30 (MSSV 2123110134): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 31 (MSSV 2123110205): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 32 (MSSV 2123110195): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 33 (MSSV 2123110199): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 34 (MSSV 2123110108): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 35 (MSSV 2123220060): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 36 (MSSV 2124220029): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 37 (MSSV 2125110248): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 38 (MSSV 2123110286): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 39 (MSSV 2123220009): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 40 (MSSV 2123110318): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 41: Không tìm thấy sinh viên có MSSV 2122110350
+Dòng 42 (MSSV 2123110306): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 43 (MSSV 2123110317): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 44 (MSSV 2123110292): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 45: Không tìm thấy sinh viên có MSSV 2122110267
+Dòng 46 (MSSV 2123110293): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 47: Không tìm thấy sinh viên có MSSV 2122110362
+Dòng 48 (MSSV 2123110291): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 49: Không tìm thấy sinh viên có MSSV 2122110449
+Dòng 50 (MSSV 2123110299): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 51 (MSSV 2123110322): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 52 (MSSV 2123110314): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 53 (MSSV 2123110353): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 54: Không tìm thấy sinh viên có MSSV 2121110104
+Dòng 55 (MSSV 2123110309): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 56: Không tìm thấy sinh viên có MSSV 2122110312
+Dòng 57 (MSSV 2123110313): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 58 (MSSV 2123110300): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 59 (MSSV 2123110320): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 60 (MSSV 2123110316): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 61 (MSSV 2123110319): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 62 (MSSV 2123110302): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 63 (MSSV 2123110303): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 64 (MSSV 2123110310): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 65 (MSSV 2123110352): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 66: Không tìm thấy sinh viên có MSSV 2122110258
+Dòng 67 (MSSV 2123110288): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 68: Không tìm thấy sinh viên có MSSV 2122110368
+Dòng 69 (MSSV 2123110357): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 70 (MSSV 2123110362): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.
+Dòng 71 (MSSV 2123110359): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 43 năm ngày Nhà giáo Việt Nam 20/11' trước đó.

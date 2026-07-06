@@ -1,0 +1,65 @@
+DANH SÁCH KHÔNG NHẬP ĐƯỢC
+
+Dòng 13 (MSSV 2124110285): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 14 (MSSV 2124110286): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 17 (MSSV 2124350033): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 18 (MSSV 2125110197): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 23 (MSSV 2124220004): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 26 (MSSV 2124220018): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 31 (MSSV 2124220037): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 32 (MSSV 2124220003): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 33: Không tìm thấy sinh viên có MSSV 1124110206
+Dòng 35 (MSSV 2124220028): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 36 (MSSV 2125110232): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 37 (MSSV 2125110201): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 40 (MSSV 2124350022): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 42 (MSSV 2123110213): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 44 (MSSV 2123110195): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 45 (MSSV 2123110197): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 46 (MSSV 2125110238): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 48 (MSSV 2125110133): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 50 (MSSV 2124220034): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 51 (MSSV 2125110133): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 56 (MSSV 2124110301): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 57 (MSSV 2124110291): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 58 (MSSV 2125110141): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 60 (MSSV 2124110059): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 61 (MSSV 2123110199): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 62: Không tìm thấy sinh viên có MSSV 212511094
+Dòng 66 (MSSV 2125110257): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 68 (MSSV 2125110264): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 69 (MSSV 2124110288): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 72 (MSSV 2124110220): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 74 (MSSV 2124110212): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 76 (MSSV 2124110261): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 77 (MSSV 2124220005): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 78 (MSSV 2124220032): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 79 (MSSV 2124110212): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 80 (MSSV 2124220032): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 82: Không tìm thấy sinh viên có MSSV 212511005
+Dòng 83 (MSSV 2124110310): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 84 (MSSV 2123110226): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 85 (MSSV 2125110176): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 88 (MSSV 2124110269): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 89 (MSSV 2123110079): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 94 (MSSV 2124110283): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 100 (MSSV 2124110060): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 103 (MSSV 2124110286): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 106 (MSSV 2124110220): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 115 (MSSV 2123110205): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 117 (MSSV 2125350075): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 118 (MSSV 2124110159): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 119 (MSSV 2123110060): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 121 (MSSV 2124110144): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 122 (MSSV 2124110319): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 123 (MSSV 2124110162): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 124 (MSSV 2124110154): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 125 (MSSV 2124110166): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 133 (MSSV 2124110295): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 134 (MSSV 2125350075): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 144 (MSSV 2125350088): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 145 (MSSV 2124350079): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 146 (MSSV 2123110308): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 147 (MSSV 2123110199): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 148 (MSSV 2124350058): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
+Dòng 149 (MSSV 2124350118): Đã điểm danh hoạt động 'Tham gia chương trình kỷ niệm 76 năm ngày truyền thống HS - SV và tuyên dương sinh viên xuất sắc trong năm học 2024 - 2025' trước đó.
